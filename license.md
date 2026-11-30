@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/yuMwKJBDOeLzcDl19">
+  <a href="https://share.google/Aar9wHfw6OywEoK2S">
     <img src="https://img.shields.io/badge/DOWNLOAD_NOW-3F51B5?style=for_the_badge&logo=github&labelColor=1A1A1A&color=3F51B5" alt="Download" />
   </a>
 </div>
@@ -265,14 +265,14 @@ Use "Negative Prompts" to tell the AI what *not* to do, and use our "Refinement"
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/yuMwKJBDOeLzcDl19">
+  <a href="https://share.google/Aar9wHfw6OywEoK2S">
     <img src="https://img.shields.io/badge/GET_STARTED-3F51B5?style=for_the_badge&logo=github&labelColor=1A1A1A&color=3F51B5" alt="Get Started" />
   </a>
 </div>
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/yuMwKJBDOeLzcDl19">
+  <a href="https://share.google/Aar9wHfw6OywEoK2S">
     <img src="https://img.shields.io/badge/ACCESS_TOOLKIT-3F51B5?style=for_the_badge&logo=github&labelColor=1A1A1A&color=3F51B5" alt="Access Toolkit" />
   </a>
 </div>
